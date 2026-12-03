@@ -30,6 +30,7 @@ const SITEMAP_EXCLUDED_PATHS = new Set([
   '/gutter-art-south-florida/',
   '/gutter-art-south-florida-2/',
   '/lp/home-draft/',
+  '/lp/free-gutter-inspection/',
 ]);
 
 // https://astro.build/config
