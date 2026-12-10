@@ -2881,6 +2881,9 @@ form[data-lead-form] button[type="submit"].is-busy {
 }
 
 .hero-form {
+  --color-form-button-bg: var(--color-dark);
+  --color-form-button-hover: #0a3263;
+  --color-form-button-text: #fff;
   position: relative;
   z-index: 2;
   background: linear-gradient(180deg, #fff 0%, #f9fbff 100%);
@@ -2990,13 +2993,13 @@ form[data-lead-form] button[type="submit"].is-busy {
   box-sizing: border-box;
 }
 
-.hero-form button[type='submit'].btn-primary {
+form.hero-form[data-lead-form] button[type='submit'].btn-primary {
   background: var(--color-dark);
   border-color: var(--color-dark);
   color: #fff;
 }
 
-.hero-form button[type='submit'].btn-primary:hover {
+form.hero-form[data-lead-form] button[type='submit'].btn-primary:hover {
   background: #0a3263;
   border-color: #0a3263;
   color: #fff;
