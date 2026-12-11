@@ -311,7 +311,7 @@ const serviceHref = (svc) => asStr(svc?.href).trim()
         >
           <div class="hero-form-heading">
             {!isLp ? <div class="hero-form-kicker">{universalFormKicker}</div> : null}
-            <h2 class:list={[{ 'lp-preserve-case': isKeywordLp }]}>{universalFormHeadingDisplay}</h2>
+            <p class:list={['hero-form-title', { 'lp-preserve-case': isKeywordLp }]}>{universalFormHeadingDisplay}</p>
           </div>
           <p class="hero-form-sub">{universalFormIntroDisplay}</p>
           <div class="hero-form-grid">
