@@ -300,13 +300,11 @@ const whyChooseBullets = [
   </main>
 
   <footer class="footer">
-    <section id="contact" class="section contact footer-estimate" aria-labelledby="services-footer-estimate-heading">
+    <section id="contact" class="section contact footer-estimate" aria-label="Tell us about your project">
       <div class="container">
         <div class="contact-wrapper">
           <div class="contact-info">
-            <h2 class="section-title" id="services-footer-estimate-heading">
-              {asStr(footerEstimate?.headline) || 'Need Gutter Help in South Florida?'}
-            </h2>
+            <p class="section-title" id="services-footer-estimate-heading">{asStr(footerEstimate?.headline) || 'Need Gutter Help in South Florida?'}</p>
             <p>{asStr(footerEstimate?.intro) || FOOTER_ESTIMATE_SECTION_INTRO_FALLBACK}</p>
             <FooterContactInfo
               variant="estimate"

@@ -793,13 +793,11 @@ const serviceHref = (svc) => asStr(svc?.href).trim()
   </main>
 
   <footer class="footer">
-    <section id="contact" class="section contact footer-estimate" aria-labelledby="footer-estimate-heading">
+    <section id="contact" class="section contact footer-estimate" aria-label="Tell us about your project">
       <div class="container">
         <div class="contact-wrapper">
           <div class="contact-info">
-            <h2 class:list={['section-title', { 'lp-preserve-case': isKeywordLp }]} id="footer-estimate-heading">
-              {footerEstimateHeadingDisplay}
-            </h2>
+            <p class:list={['section-title', { 'lp-preserve-case': isKeywordLp }]} id="footer-estimate-heading">{footerEstimateHeadingDisplay}</p>
             <p>{footerEstimateIntro(footerEstimate?.intro)}</p>
             <FooterContactInfo
               variant="estimate"

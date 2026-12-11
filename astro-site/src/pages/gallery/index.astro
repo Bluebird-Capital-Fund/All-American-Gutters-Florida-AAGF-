@@ -246,18 +246,18 @@ const universalRequiredIndicator = asStr(formsCfg?.requiredIndicator) || '*'
               />
               <div class="projects-lightbox-panel">
                 <button type="button" class="projects-lightbox-close" data-lightbox-close aria-label="Close gallery">
-                  <span aria-hidden="true">Ã—</span>
+                  <span aria-hidden="true">×</span>
                 </button>
                 <p class="projects-lightbox-index" aria-live="polite" />
                 <button type="button" class="projects-lightbox-nav projects-lightbox-prev" aria-label="Previous photo">
-                  <span aria-hidden="true">â€¹</span>
+                  <span aria-hidden="true">‹</span>
                 </button>
                 <figure class="projects-lightbox-figure">
                   <img class="projects-lightbox-img" src="" alt="" />
                   <figcaption class="projects-lightbox-caption" />
                 </figure>
                 <button type="button" class="projects-lightbox-nav projects-lightbox-next" aria-label="Next photo">
-                  <span aria-hidden="true">â€º</span>
+                  <span aria-hidden="true">›</span>
                 </button>
               </div>
             </div>
@@ -274,7 +274,7 @@ const universalRequiredIndicator = asStr(formsCfg?.requiredIndicator) || '*'
       <div class="container">
         <div class="contact-wrapper">
           <div class="contact-info">
-            <h2 class="section-title">{asStr(footerEstimate?.headline) || 'Need Gutter Help in South Florida?'}</h2>
+            <p class="section-title">{asStr(footerEstimate?.headline) || 'Need Gutter Help in South Florida?'}</p>
             <p>{asStr(footerEstimate?.intro) || FOOTER_ESTIMATE_SECTION_INTRO_FALLBACK}</p>
             <FooterContactInfo variant="estimate" phoneTel={phoneTel} phoneDisplay={phoneDisplay} email={email} address={address} addressHref={addressHref} />
           </div>
