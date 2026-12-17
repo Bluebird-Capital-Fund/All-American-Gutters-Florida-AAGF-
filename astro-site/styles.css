@@ -61,6 +61,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 section[id] {
@@ -2460,6 +2461,8 @@ form[data-lead-form] button[type="submit"].is-busy {
   gap: var(--space-sm);
   align-items: flex-start;
   text-align: left;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .footer-col {
@@ -2546,7 +2549,7 @@ form[data-lead-form] button[type="submit"].is-busy {
 .footer-logo {
   height: 78px;
   width: auto;
-  max-width: 380px;
+  max-width: min(380px, 100%);
   object-fit: contain;
   margin: 0;
   padding: 0;
@@ -4444,7 +4447,8 @@ form.hero-form[data-lead-form] button[type='submit'].btn-primary:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
   padding: 0.8rem 0;
 }
 
@@ -4510,6 +4514,7 @@ form.hero-form[data-lead-form] button[type='submit'].btn-primary:hover {
 
 .footer-support nav {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-md);
 }
 
