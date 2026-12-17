@@ -37,7 +37,7 @@ const PAGE = {
   eyebrow: 'Gutter Replacement',
   headline: 'Gutter Replacement in Boca Raton, FL',
   lead:
-    'If your gutters are leaking in multiple spots, pulling away from the roof, or overflowing no matter how often they’re cleaned, the system is usually past repair. Our Boca Raton gutter replacement service replaces failing systems with setups that can actually handle heavy rain, humidity, and daily wear without constant issues.',
+    'If your gutters leak in several spots, pull away, or overflow after every cleaning, they’re past repair. Our Boca Raton gutter replacement service installs a system that can handle heavy rain.',
   heroFormIntro:
     'Schedule a free consultation and get a replacement system built for Boca Raton weather.',
   meta: {

@@ -13,7 +13,7 @@ export const guttersHighlandBeachFlPage = {
   eyebrow: 'Highland Beach Gutters',
   headline: 'Gutters in Highland Beach',
   lead:
-    'Highland Beach sits directly along the coastline, where salt air, strong winds, and sudden coastal storms put constant pressure on exterior systems. Gutters are exposed to corrosion, heavy rain bursts, and wind-driven water that pushes gutters beyond normal capacity. As a trusted Highland Beach gutter company, All American Gutters installs and services systems built to resist salt exposure and handle coastal drainage demands.',
+    'Highland Beach gutters face salt air, wind, and sudden coastal storms. All American Gutters installs and services Highland Beach gutters that resist salt and move heavy rain.',
   heroFormIntro:
     'Tell us about your Highland Beach property and get a free consultation with clear next steps.',
   meta: {

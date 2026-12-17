@@ -13,7 +13,7 @@ export const guttersPalmSpringsFlPage = {
   eyebrow: 'Palm Springs Gutters',
   headline: 'Gutters in Palm Springs',
   lead:
-    'Palm Springs sits in a dense residential pocket of Palm Beach County where summer downpours, fast drainage runoff, and mature tree coverage all put constant pressure on home gutter systems. All American Gutters is a trusted Palm Springs gutter company focused on durable, long-term protection. We handle Palm Springs gutters with systems designed for heavy rain bursts, debris-heavy environments, and Florida humidity that speeds up wear.',
+    'Palm Springs gutters take summer downpours, fast runoff, and tree debris. All American Gutters installs Palm Springs gutters built for heavy rain and Florida humidity.',
   heroFormIntro:
     'Tell us about your Palm Springs property and get a free consultation with clear next steps.',
   meta: {

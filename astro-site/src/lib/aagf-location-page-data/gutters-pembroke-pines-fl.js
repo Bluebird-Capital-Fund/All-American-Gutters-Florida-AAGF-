@@ -13,7 +13,7 @@ export const guttersPembrokePinesFlPage = {
   eyebrow: 'Pembroke Pines Gutters',
   headline: 'Gutters in Pembroke Pines',
   lead:
-    'Pembroke Pines sits in one of the most storm-active zones of Broward County, where heavy afternoon rain, long humid stretches, and dense suburban landscaping constantly push drainage systems to their limits. Pembroke Pines gutters need to handle sudden downpours, humidity, and wind-driven debris from mature trees across residential neighborhoods. All American Gutters is a trusted Pembroke Pines gutter company delivering durable, storm-ready solutions built for local conditions and year-round performance.',
+    'Pembroke Pines gutters take heavy afternoon rain, humidity, and tree debris. All American Gutters installs Pembroke Pines gutters built for those storms.',
   heroFormIntro:
     'Tell us about your Pembroke Pines property and get a free consultation with clear next steps.',
   meta: {

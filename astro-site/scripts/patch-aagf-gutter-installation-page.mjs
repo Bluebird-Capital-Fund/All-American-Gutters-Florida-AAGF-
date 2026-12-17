@@ -38,7 +38,7 @@ const PAGE = {
   eyebrow: 'Gutter Installation',
   headline: 'Boca Raton Gutter Installation',
   lead:
-    'If your property doesn’t have gutters or the current system can’t handle Boca Raton rain, you’re going to see water where it shouldn’t be. Overflow, pooling, and fascia damage show up fast here. Our Boca Raton gutter installation service is built to install systems that actually handle heavy storms, humidity, and daily wear without constant issues.',
+    'If your property has no gutters, or the system can’t handle Boca Raton rain, overflow shows up fast. Our Boca Raton gutter installation service installs systems built for heavy storms.',
   heroFormIntro:
     'Schedule a free consultation and get a gutter system built for Boca Raton storms.',
   meta: {

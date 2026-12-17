@@ -13,7 +13,7 @@ export const guttersWiltonManorsFlPage = {
   eyebrow: 'Wilton Manors Gutters',
   headline: 'Gutters in Wilton Manors',
   lead:
-    'Frequent storms, high humidity, and low-lying terrain make drainage a constant concern in Wilton Manors. When gutters can’t keep up, water builds quickly around foundations and walkways. All American Gutters is a trusted Wilton Manors gutter company known for building systems that hold up through repeated rain cycles. We install and service Wilton Manors gutters designed for local conditions.',
+    'When Wilton Manors gutters can’t keep up, water builds around foundations and walkways. All American Gutters installs Wilton Manors gutters that hold through repeated rain.',
   heroFormIntro:
     'Tell us about your Wilton Manors property and get a free consultation with clear next steps.',
   meta: {

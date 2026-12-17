@@ -13,7 +13,7 @@ export const guttersCoralSpringsFlPage = {
   eyebrow: 'Coral Springs Gutters',
   headline: 'Gutters in Coral Springs',
   lead:
-    'Homes in Coral Springs deal with frequent afternoon storms, high humidity, and heavy tree coverage that quickly pushes gutter systems past their limit. Coral Springs gutters often fail when water can’t drain fast enough during sudden downpours, especially in neighborhoods with older rooflines or dense landscaping. All American Gutters is a trusted Coral Springs gutter company providing reliable systems built for local weather pressure and year-round runoff control.',
+    'Coral Springs gutters often fail when afternoon storms and tree cover send more water than the system can drain. All American Gutters installs Coral Springs gutters built for that runoff.',
   heroFormIntro:
     'Tell us about your Coral Springs property and get a free consultation with clear next steps.',
   meta: {

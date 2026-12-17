@@ -37,7 +37,7 @@ const PAGE = {
   eyebrow: 'Gutter Repair',
   headline: 'Gutter Repair in Boca Raton',
   lead:
-    'If your gutters are spilling over every time a Boca Raton storm rolls in, or you’re noticing water dripping where it shouldn’t, that’s usually a sign the system is struggling. Our Boca Raton gutter repair service at All American Gutters Florida is built to fix those issues quickly and properly, so your system can handle heavy rain, wind, and year-round humidity without falling apart again.',
+    'If your gutters spill over in a Boca Raton storm, the system is struggling. Our Boca Raton gutter repair service at All American Gutters Florida fixes those leaks so they can handle heavy rain.',
   heroFormIntro:
     'Get clarity on your gutters with a free consultation and expert recommendations.',
   meta: {

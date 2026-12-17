@@ -13,7 +13,7 @@ export const guttersPalmBeachGardensFlPage = {
   eyebrow: 'Palm Beach Gardens Gutters',
   headline: 'Gutters in Palm Beach Gardens',
   lead:
-    'Palm Beach Gardens sits in a pocket of Palm Beach County where heavy summer rain bands, tropical moisture, and dense landscaping all push drainage systems hard year-round. Palm Beach Gardens gutters need to handle heavy rain bursts, constant leaf and palm debris, and high humidity that keeps moisture sitting in shaded areas. All American Gutters is a trusted Palm Beach Gardens gutter company helping homeowners prevent overflow, fascia damage, and long-term structural water issues.',
+    'Palm Beach Gardens gutters handle heavy rain, palm debris, and humidity that lingers in the shade. All American Gutters installs Palm Beach Gardens gutters to stop overflow and fascia damage.',
   heroFormIntro:
     'Tell us about your Palm Beach Gardens property and get a free consultation with clear next steps.',
   meta: {

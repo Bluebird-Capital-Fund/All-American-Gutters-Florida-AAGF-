@@ -13,7 +13,7 @@ export const lantanaGuttersFlPage = {
   eyebrow: 'Lantana Gutters',
   headline: 'Gutters in Lantana',
   lead:
-    'Lantana sits right along the Intracoastal with salt air, sudden downpours, and flat coastal drainage that puts constant pressure on home gutter systems. In this environment, small issues turn into overflow fast, especially on older roofs and low-slope residential buildings near the coast. We handle Lantana gutters with solutions built for coastal moisture, wind-driven rain, and year-round debris buildup. All American Gutters is a trusted Lantana gutter company helping homeowners protect foundations from constant water intrusion risks.',
+    'Lantana gutters face salt air, sudden downpours, and flat coastal drainage. All American Gutters installs Lantana gutters that keep water off foundations.',
   heroFormIntro:
     'Tell us about your Lantana property and get a free consultation with clear next steps.',
   meta: {

@@ -9,7 +9,7 @@ export const guttersSouthFloridaPage = {
   eyebrow: 'Gutters',
   headline: 'Gutters in South Florida',
   lead:
-    "Overflowing gutters, water pooling around your home, or an outdated system that can't keep up with heavy rain? All American Gutters provides professional gutters in South Florida, from new installations and repairs to replacements and routine maintenance. We help homeowners and property managers find the right solution for their property, with clear estimates and careful workmanship from start to finish.",
+    "Overflowing gutters or a system that can't keep up with heavy rain? All American Gutters installs, repairs, and maintains gutters in South Florida.",
   heroFormIntro:
     'Request your free estimate and get clear next steps for your South Florida gutters.',
   meta: {

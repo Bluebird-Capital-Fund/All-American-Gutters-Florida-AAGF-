@@ -13,7 +13,7 @@ export const guttersDeerfieldBeachFlPage = {
   eyebrow: 'Deerfield Beach Gutters',
   headline: 'Gutters in Deerfield Beach',
   lead:
-    'Deerfield Beach sits in a tight coastal corridor where ocean air, fast afternoon storms, and dense residential landscaping all combine to stress drainage systems year-round. That’s why Deerfield Beach gutters need to be designed for both salt exposure and high-volume rain. All American Gutters is a trusted Deerfield Beach gutter company focused on systems that hold up in real coastal conditions.',
+    'Deerfield Beach gutters need to handle salt air and high-volume coastal rain. All American Gutters installs Deerfield Beach gutters that hold up in those conditions.',
   heroFormIntro:
     'Tell us about your Deerfield Beach property and get a free consultation with clear next steps.',
   meta: {

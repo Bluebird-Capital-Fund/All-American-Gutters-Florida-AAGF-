@@ -13,7 +13,7 @@ export const guttersGreenacresFlPage = {
   eyebrow: 'Greenacres Gutters',
   headline: 'Gutters in Greenacres',
   lead:
-    'Greenacres sits in a high-rainfall pocket of central Palm Beach County where flat terrain, fast summer storms, and dense residential landscaping all combine to push gutter systems to their limit. Water tends to sit longer and move slower here, especially during extended rainy periods. That’s why Greenacres gutters need to be designed for consistent flow and heavy runoff management. All American Gutters is a trusted Greenacres gutter company focused on long-term drainage performance in these conditions.',
+    'Greenacres gutters need steady flow where flat ground and summer storms leave water sitting. All American Gutters installs Greenacres gutters for that heavy runoff.',
   heroFormIntro:
     'Tell us about your Greenacres property and get a free consultation with clear next steps.',
   meta: {

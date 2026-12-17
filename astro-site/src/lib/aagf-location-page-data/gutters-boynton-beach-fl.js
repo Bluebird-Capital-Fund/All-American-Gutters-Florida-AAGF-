@@ -13,7 +13,7 @@ export const guttersBoyntonBeachFlPage = {
   eyebrow: 'Boynton Beach Gutters',
   headline: 'Gutters in Boynton Beach',
   lead:
-    'Heavy afternoon storms, coastal humidity, and flat rooflines put constant pressure on Boynton Beach gutters. When systems can’t keep up, water spills fast and starts damaging fascia, landscaping, and foundations. All American Gutters is a trusted Boynton Beach gutter company known for getting it right the first time. We install and service gutters in Boynton Beach built to handle local conditions.',
+    'Boynton Beach gutters spill fast when afternoon storms and flat roofs overload the system. All American Gutters installs and services gutters in Boynton Beach for that weather.',
   heroFormIntro:
     'Tell us about your Boynton Beach property and get a free consultation with clear next steps.',
   meta: {

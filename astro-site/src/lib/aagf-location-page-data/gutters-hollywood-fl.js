@@ -13,7 +13,7 @@ export const guttersHollywoodFlPage = {
   eyebrow: 'Hollywood Gutters',
   headline: 'Gutters in Hollywood, FL',
   lead:
-    'Hollywood sits between dense coastal exposure and inland drainage pressure, where wind-driven storms off the Atlantic and flat terrain create fast runoff problems during heavy rain. That’s why gutters in Hollywood, FL need to be built for both sudden downpours and slow drainage conditions. All American Gutters is a trusted Hollywood gutter company focused on systems that perform in these exact conditions.',
+    'Gutters in Hollywood, FL need to handle sudden downpours and flat, slow drainage. All American Gutters installs Hollywood gutters for those conditions.',
   heroFormIntro:
     'Tell us about your Hollywood property and get a free consultation with clear next steps.',
   meta: {

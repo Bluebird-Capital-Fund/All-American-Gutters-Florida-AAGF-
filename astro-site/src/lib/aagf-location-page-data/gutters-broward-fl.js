@@ -13,7 +13,7 @@ export const guttersBrowardFlPage = {
   eyebrow: 'Broward County Gutters',
   headline: 'Gutters in Broward County',
   lead:
-    'South Florida’s rapid storms, coastal humidity, and dense urban development put constant pressure on drainage systems across the region. Broward gutters often struggle with sudden downpours that overwhelm undersized systems, especially in neighborhoods with heavy tree cover or older roofing layouts. All American Gutters is a trusted Broward gutter company providing durable, storm-ready systems built for long-term performance in local conditions.',
+    'Broward gutters often overflow when sudden downpours hit undersized systems. All American Gutters installs Broward gutters built for local storms and year-round rain.',
   heroFormIntro:
     'Tell us about your Broward County property and get a free consultation with clear next steps.',
   meta: {

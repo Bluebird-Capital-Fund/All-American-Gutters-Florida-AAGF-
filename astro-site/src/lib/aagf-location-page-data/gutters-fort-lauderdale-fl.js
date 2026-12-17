@@ -13,7 +13,7 @@ export const guttersFortLauderdaleFlPage = {
   eyebrow: 'Fort Lauderdale Gutters',
   headline: 'Gutters in Fort Lauderdale',
   lead:
-    'In Fort Lauderdale, sudden downpours, salt-heavy air, and long humid stretches push every system to its limit. When water can’t move fast enough, it spills into fascia, soffits, and foundations fast. That’s why Fort Lauderdale gutters need to be installed and maintained with local conditions in mind. All American Gutters is a trusted Fort Lauderdale gutter company focused on systems built to handle coastal pressure and year-round rainfall.',
+    'Fort Lauderdale gutters take sudden downpours, salt air, and long humid stretches. All American Gutters installs and maintains Fort Lauderdale gutters built for that coastal weather.',
   heroFormIntro:
     'Tell us about your Fort Lauderdale property and get a free consultation with clear next steps.',
   meta: {

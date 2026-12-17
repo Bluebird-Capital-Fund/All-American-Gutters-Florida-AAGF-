@@ -37,7 +37,7 @@ const PAGE = {
   eyebrow: 'Gutter Cleaning',
   headline: 'Gutter Cleaning in Boca Raton',
   lead:
-    'If your gutters are overflowing every time it rains in Boca Raton, it usually means they’re already packed with palm debris, roof grit, or standing buildup. Our Boca Raton gutter cleaning service clears systems the right way so water can actually move again before it turns into leaks, fascia damage, or drainage issues.',
+    'If your gutters overflow in Boca Raton rain, they’re packed with palm debris or roof grit. Our Boca Raton gutter cleaning service clears them so water can move again.',
   heroFormIntro:
     'Schedule a free consultation and get your gutters flowing properly again.',
   meta: {

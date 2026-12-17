@@ -13,7 +13,7 @@ export const guttersWestPalmBeachFlPage = {
   eyebrow: 'West Palm Beach Gutters',
   headline: 'Gutters in West Palm Beach',
   lead:
-    'West Palm Beach homes deal with longer storm cycles, inland humidity, and sudden coastal weather shifts that can overwhelm drainage systems without warning. Heavy rain often builds over time here, not just in short bursts, which puts sustained pressure on gutters and downspouts. That’s why West Palm Beach gutters need to be designed for both volume and duration. All American Gutters is a trusted West Palm Beach gutter company focused on systems that perform through extended rain and humid conditions.',
+    'West Palm Beach gutters take longer storm cycles and heavy humidity, not just short bursts. All American Gutters designs West Palm Beach gutters for that volume.',
   heroFormIntro:
     'Tell us about your West Palm Beach property and get a free consultation with clear next steps.',
   meta: {

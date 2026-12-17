@@ -13,7 +13,7 @@ export const guttersParklandFlPage = {
   eyebrow: 'Parkland Gutters',
   headline: 'Gutters in Parkland, Florida',
   lead:
-    'Parkland sits between dense tree cover and managed canal systems, where sudden summer downpours and hurricane-season bands can push drainage systems to their limits. Parkland gutters need to manage heavy leaf load, steady rainfall, and moisture that lingers in tree-covered areas. All American Gutters is a trusted Parkland gutter company helping homeowners prevent overflow, fascia damage, and long-term water intrusion.',
+    'Parkland gutters manage heavy leaves, steady rain, and moisture under tree cover. All American Gutters installs Parkland gutters that limit overflow and fascia damage.',
   heroFormIntro:
     'Tell us about your Parkland property and get a free consultation with clear next steps.',
   meta: {
