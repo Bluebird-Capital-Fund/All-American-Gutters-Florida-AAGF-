@@ -4627,18 +4627,13 @@ form.hero-form[data-lead-form] button[type='submit'].btn-primary:hover {
     margin-bottom: 0.04rem;
   }
 
-  /* City, service, and services hub — call button before the long intro */
+  /* City, service, and services hub — intro, then the call button */
   .is-city .breadcrumbs {
     padding: 0.35rem 0;
   }
 
   .city-hero {
     padding-top: 0.65rem;
-  }
-
-  .city-hero .hero-copy {
-    display: flex;
-    flex-direction: column;
   }
 
   .city-hero .hero-eyebrow {
@@ -4660,15 +4655,8 @@ form.hero-form[data-lead-form] button[type='submit'].btn-primary:hover {
     margin-bottom: 0.4rem;
   }
 
-  .city-hero .hero-actions {
-    order: 1;
-    margin-top: 0.1rem;
-  }
-
   .city-hero .hero-lead {
-    order: 2;
-    margin-top: 0.85rem;
-    margin-bottom: 0;
+    margin-bottom: 0.65rem;
     font-size: 0.95rem;
     line-height: 1.4;
   }
