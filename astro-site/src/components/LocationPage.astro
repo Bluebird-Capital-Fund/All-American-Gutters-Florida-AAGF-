@@ -102,6 +102,7 @@ const pageDescription =
   canonicalPath={pageCanonicalPath}
   theme={_settings?.theme}
   forms={{ submitPath: asStr(_settings?.forms?.submitPath) || '/api/lead' }}
+  bodyClass="is-city"
 >
   <header class="header">
     <div class="offer-bar">
@@ -125,7 +126,7 @@ const pageDescription =
   <SiteBreadcrumbs variant="location" slug={slug} />
 
   <main>
-    <section class="hero hero-split">
+    <section class="hero hero-split city-hero">
       <div class="hero-bg" style={heroBgStyle}></div>
       <div class="container hero-split-inner">
         <div class="hero-copy">

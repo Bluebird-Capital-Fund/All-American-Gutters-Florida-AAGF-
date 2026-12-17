@@ -139,6 +139,7 @@ const homeBrandLink =
   canonicalPath={pageCanonicalPath}
   theme={settings?.theme}
   forms={{ submitPath: asStr(settings?.forms?.submitPath) || '/api/lead' }}
+  bodyClass="is-city"
 >
   <header class="header">
     <div class="offer-bar">
@@ -162,7 +163,7 @@ const homeBrandLink =
   <SiteBreadcrumbs variant="service" slug={pageCanonicalSlug} />
 
   <main>
-    <section class="hero hero-split">
+    <section class="hero hero-split city-hero">
       <div class="hero-bg" style={heroBgStyle}></div>
       <div class="container hero-split-inner">
         <div class="hero-copy">
