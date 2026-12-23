@@ -94,6 +94,16 @@ const projects = hp.projects
 const lpProjectsSlides = isLp ? getLpProjectsSlides(lpSlug) : null
 const projectsSlides = lpProjectsSlides || (Array.isArray(projects?.slides) ? projects.slides : [])
 const whyChoose = hp.whyChoose
+const whyChooseBullets = Array.isArray(whyChoose?.bullets) ? [...whyChoose.bullets] : []
+if (
+  !isLp &&
+  !whyChooseBullets.some((b) => asStr(b?.title).startsWith('Seamless gutters for a perfect fit'))
+) {
+  whyChooseBullets.push({
+    title: 'Seamless gutters for a perfect fit:',
+    text: 'Our custom seamless gutters complement Boca Raton properties, minimize leaks, and provide reliable drainage with a clean, finished look.',
+  })
+}
 const whyStamp = whyChoose?.stamp
 const whyCtas = whyChoose?.ctas
 const services = hp.services
@@ -506,7 +516,7 @@ const serviceHref = (svc) => asStr(svc?.href).trim()
           </h2>
           <p class="section-lead" set:html={lpHtml(whyChoose?.lead)} />
           <ul class="why-choose-list">
-            {whyChoose?.bullets?.map((b) => (
+            {whyChooseBullets.map((b) => (
               <li>
                 <strong>{lpText(b.title)}</strong>{' '}
                 <span set:html={lpHtml(b.text)} />

@@ -65,6 +65,12 @@ const WHY_CHOOSE = {
       title: 'Clear communication:',
       text: 'Expect transparent pricing, detailed recommendations, and timelines you can rely on.',
     },
+    {
+      _type: 'whyChooseBullet',
+      _key: 'aagf-why-seamless',
+      title: 'Seamless gutters for a perfect fit:',
+      text: 'Our custom seamless gutters complement Boca Raton properties, minimize leaks, and provide reliable drainage with a clean, finished look.',
+    },
   ],
   stamp: {
     homesCountKey: 'whyChooseHomesCount',
